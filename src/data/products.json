@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "price": 120,
+    "oldPrice": 150,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+    "rating": 4.6,
+    "stock": 12,
+    "description": "High-quality wireless headphones with deep bass and clear sound.",
+    "isNew": true
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch",
+    "price": 95,
+    "oldPrice": 110,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+    "rating": 4.4,
+    "stock": 8,
+    "description": "Stylish smart watch with fitness tracking."
+  },
+  {
+    "id": 3,
+    "title": "Running Shoes",
+    "price": 80,
+    "oldPrice": 99,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+    "rating": 4.7,
+    "stock": 15,
+    "description": "Comfortable running shoes.",
+    "isNew": true
+  },
+  {
+    "id": 4,
+    "title": "Backpack",
+    "price": 45,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=600",
+    "rating": 4.3,
+    "stock": 20,
+    "description": "Modern backpack with spacious compartments for daily use."
+  },
+  {
+    "id": 5,
+    "title": "Sunglasses",
+    "price": 35,
+    "oldPrice": 50,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
+    "rating": 4.2,
+    "stock": 18,
+    "description": "Elegant sunglasses with UV protection."
+  },
+  {
+    "id": 6,
+    "title": "Desk Lamp",
+    "price": 40,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600",
+    "rating": 4.5,
+    "stock": 10,
+    "description": "Minimal desk lamp perfect for study and workspace lighting."
+  }
+]
